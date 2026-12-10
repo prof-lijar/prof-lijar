@@ -11,22 +11,8 @@ Eminem . The Beatles . ABBA
 
 ## Achievements
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚀 [Founder @SuperJar](https://super-jar.com/)
-KAIST OverEdge Final Top 25 Startup — [KAIST OverEdge](https://kaist-overedge.kr/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏆 Best Storytelling Recognition Award
-NASA Space Apps 2026 Seoul — [Recognition](https://nasaspaceappskr.org/2026/ko/hall-of-fame/recognitions/) · [Project](https://rust-rebels-mars.vercel.app/)
-
-</td>
-</tr>
-</table>
+- 🚀 Founder @[SuperJar](https://super-jar.com/) — KAIST OverEdge Final Top 25 Startup ([KAIST OverEdge](https://kaist-overedge.kr/))
+- 🏆 Best Storytelling Recognition Award, NASA Space Apps 2026 Seoul ([Recognition](https://nasaspaceappskr.org/2026/ko/hall-of-fame/recognitions/) · [Project](https://rust-rebels-mars.vercel.app/))
 
 ## Current Projects
 

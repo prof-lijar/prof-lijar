@@ -19,7 +19,7 @@ Eminem . The Beatles . ABBA
 
 - [Book-Writer: An Autonomous Multi-Agent Pipeline for Overnight Long-Form Book Generation with Locally Hosted Language Models](https://lijar.skilaxy.com/paper/book-writer-an-autonomous-multi-agent-pipeline-for-overnight.pdf) — LI JAR, SuperJAR · Orchast Agent Project (2026).
 - [VR Shopping, Fitting, and Recommendation Service Based on Interactive Interface](https://lijar.skilaxy.com/paper/iconi2024-vrshopping-fitting-recommending-service.pdf) — Sook Youn Kwon, LI JAR · KSII ICONI 2024, Taiwan.
-- [Orchast Agent: Control Boundaries in Task-Specific AI Workflows](https://lijar.skilaxy.com/paper/orchast-agent-control-boundaries.pdf) — LI JAR · Self-published technical report (2026).
+- [Orchast Agent: Control Boundaries in Task-Specific AI Workflows](https://lijar.skilaxy.com/paper/orchast-agent-control-boundaries.pdf) — LI JAR · Orchast Agent Project · Self-published research manuscript (2026).
 
 ## Current Projects
 

@@ -15,12 +15,12 @@ Eminem . The Beatles . ABBA
 - 🏆 Best Storytelling Recognition Award, NASA Space Apps 2026 Seoul ([Recognition](https://nasaspaceappskr.org/2026/ko/hall-of-fame/recognitions/) · [Project](https://rust-rebels-mars.vercel.app/))
 - 🥇 Grand Prize, DIVE 2026 BUSAN (글로벌 데이터 해커톤) · [Project](https://szll-busin-dive.vercel.app/)
 
-## Current Projects
-
-- 🔬 [orchast_agent](https://github.com/prof-lijar/orchast_agent) — AI agent orchestration framework coordinating multiple AI agents to solve complex tasks through structured collaboration.
-- 🤖 [vision-guided-robot-pick-system](https://github.com/prof-lijar/vision-guided-robot-pick-system) — Vision-guided robot pick system, a research project at Telos.
-
 ## Papers and Research
 
 - [Book-Writer: An Autonomous Multi-Agent Pipeline for Overnight Long-Form Book Generation with Locally Hosted Language Models](https://lijar.skilaxy.com/paper/book-writer-an-autonomous-multi-agent-pipeline-for-overnight.pdf) — LI JAR, SuperJAR · Orchast Agent Project (2026).
 - [VR Shopping, Fitting, and Recommendation Service Based on Interactive Interface](https://lijar.skilaxy.com/paper/iconi2024-vrshopping-fitting-recommending-service.pdf) — Sook Youn Kwon, LI JAR · KSII ICONI 2024, Taiwan.
+
+## Current Projects
+
+- 🔬 [orchast_agent](https://github.com/prof-lijar/orchast_agent) — AI agent orchestration framework coordinating multiple AI agents to solve complex tasks through structured collaboration.
+- 🤖 [vision-guided-robot-pick-system](https://github.com/prof-lijar/vision-guided-robot-pick-system) — Vision-guided robot pick system, a research project at Telos.

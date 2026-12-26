@@ -28,4 +28,5 @@ Eminem . The Beatles . ABBA
 
 ## Open Source Contributions
 
+- [Agno Agent UI](https://github.com/agno-agi/agent-ui) – [Native line and bar charts in agent responses](https://github.com/agno-agi/agent-ui/pull/162) · **PR submitted; awaiting maintainer review.** Responsive Recharts visualizations, accessible data tables, and regression tests.
 - [Google ADK Recipes](https://github.com/google/adk-recipes) — [Offline smoke-testing a tool-using ADK agent](https://github.com/google/adk-recipes/issues/2983) · **Proposal submitted; awaiting maintainer review.** A credential-free, deterministic Python recipe for testing agent tool execution before edge deployment.
